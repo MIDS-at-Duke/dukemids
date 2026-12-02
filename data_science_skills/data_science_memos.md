@@ -33,7 +33,7 @@ If you're providing an analysis your stakeholder has asked for, then the "Decisi
 
 In the classroom, this can feel a little hard (since you won't actually get a round of iteration with your imaginary stakeholder). But it's a good practice, so try to add something you'd like if your pretend stakeholder were real.
 
-To be clear, the goal here isn't to have another summary — the idea is to very explicit state what you want to put on your stakeholder's plate to deal with or answer next.
+To be clear, the goal here isn't to have another summary, and it's not to a place to put the kind of generic "next steps" paragraph you often put at the end of a paper explaining what you think someone else should do next. The idea is to very explicit state what you want to put on your stakeholder's plate to deal with or answer next. 
 
 ### Memo Body
 
